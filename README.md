@@ -12,3 +12,4 @@ Copy-paste entry: `YYYY-MM-DD — Title. The idea in a few lines.`
 - `tiktok-personal/` — ideas for her personal TikTok, saniel.b
 - `clipping/` — clipping campaign and short-clip ideas
 - `misc/` — anything else
+- `automations/` — scripts, tests and skill drafts for her bots; see [automations/README.md](automations/README.md)
